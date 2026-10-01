@@ -13,7 +13,7 @@ export default function Header() {
       <div className="container header__inner">
         <Link to="/" className="logo" onClick={() => setOpen(false)}>
           <Logo />
-          <span className="logo__text">BrightFritexium</span>
+          <span className="logo__text">Dominion Valnex</span>
         </Link>
 
         <nav className="nav" aria-label="Main navigation">
@@ -31,7 +31,7 @@ export default function Header() {
         </nav>
 
         <div className="header__actions">
-          <Link className="btn btn--cyan btn--sm" to="/sign-up">
+          <Link className="btn btn--brand btn--sm" to="/sign-up">
             Sign Up now
           </Link>
           <button
@@ -57,7 +57,7 @@ export default function Header() {
             {l.label}
           </NavLink>
         ))}
-        <Link className="btn btn--cyan" to="/sign-up" onClick={() => setOpen(false)}>
+        <Link className="btn btn--brand" to="/sign-up" onClick={() => setOpen(false)}>
           Sign Up now
         </Link>
       </div>

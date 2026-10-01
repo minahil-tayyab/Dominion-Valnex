@@ -19,7 +19,7 @@ const setOrCreate = (attr, value, content) => {
 };
 
 const BASE_KEYWORDS = [
-  'BrightFritexium',
+  'Dominion Valnex',
   'digital wealth platform',
   'crypto investing Australia',
   'managed portfolios',

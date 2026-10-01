@@ -3,11 +3,11 @@ import LegalPage from '../components/LegalPage.jsx';
 const CONTENT = {
   title: 'Privacy Policy',
   updated: 'Last updated: September 2026',
-  keywords: ['BrightFritexium privacy policy', 'data protection Australia'],
+  keywords: ['Dominion Valnex privacy policy', 'data protection Australia'],
   sections: [
     {
       h: '1. Who we are',
-      p: 'BrightFritexium ("we", "us") operates the website brightfritexium.io and the digital wealth services described on it. For the purposes of the Australian Privacy Act 1988 (Cth), we are the data controller of the personal information described in this policy.',
+      p: 'Dominion Valnex ("we", "us") operates the website dominionvalnex-au.com and the digital wealth services described on it. For the purposes of the Australian Privacy Act 1988 (Cth), we are the data controller of the personal information described in this policy.',
     },
     {
       h: '2. Information we collect',
@@ -41,7 +41,7 @@ const CONTENT = {
     },
     {
       h: '8. Your rights',
-      p: 'Under the Australian Privacy Act you may request access to, correction of, or deletion of your personal data, object to or restrict certain processing, and ask for a portable copy. To exercise any of these rights, email support@brightfritexium.io. You may also complain to the Office of the Australian Information Commissioner (oaic.gov.au).',
+      p: 'Under the Australian Privacy Act you may request access to, correction of, or deletion of your personal data, object to or restrict certain processing, and ask for a portable copy. To exercise any of these rights, email support@dominionvalnex-au.com. You may also complain to the Office of the Australian Information Commissioner (oaic.gov.au).',
     },
     {
       h: '9. Changes to this policy',

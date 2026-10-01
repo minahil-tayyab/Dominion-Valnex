@@ -4,11 +4,11 @@ import Icon from '../components/Icon.jsx';
 
 export default function SignIn() {
   useMeta({
-    title: 'Sign In | BrightFritexium',
+    title: 'Sign In | Dominion Valnex',
     description:
-      'Existing BrightFritexium members sign in through the secure link sent after registration.',
+      'Existing Dominion Valnex members sign in through the secure link sent after registration.',
     path: '/sign-in',
-    keywords: ['BrightFritexium sign in', 'BrightFritexium login'],
+    keywords: ['Dominion Valnex sign in', 'Dominion Valnex login'],
   });
 
   return (
@@ -31,7 +31,7 @@ export default function SignIn() {
           <p className="card__text" style={{ marginTop: 12 }}>
             New here? Opening an account takes two minutes.
           </p>
-          <Link className="btn btn--cyan" to="/sign-up" style={{ marginTop: 24 }}>
+          <Link className="btn btn--brand" to="/sign-up" style={{ marginTop: 24 }}>
             Sign Up now
             <Icon name="arrow-right" size={17} />
           </Link>

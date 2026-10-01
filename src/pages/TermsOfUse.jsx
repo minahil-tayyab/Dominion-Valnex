@@ -3,11 +3,11 @@ import LegalPage from '../components/LegalPage.jsx';
 const CONTENT = {
   title: 'Terms of Use',
   updated: 'Last updated: September 2026',
-  keywords: ['BrightFritexium terms of use', 'platform terms Australia'],
+  keywords: ['Dominion Valnex terms of use', 'platform terms Australia'],
   sections: [
     {
       h: '1. Agreement',
-      p: 'By using brightfritexium.io and the BrightFritexium platform you agree to these Terms of Use. If you do not agree, please do not use the service. These terms apply alongside our Privacy Policy and Risk Disclosure, which form part of the agreement between us.',
+      p: 'By using dominionvalnex-au.com and the Dominion Valnex platform you agree to these Terms of Use. If you do not agree, please do not use the service. These terms apply alongside our Privacy Policy and Risk Disclosure, which form part of the agreement between us.',
     },
     {
       h: '2. Eligibility',
@@ -31,7 +31,7 @@ const CONTENT = {
     },
     {
       h: '7. Intellectual property',
-      p: 'All content on this site - text, graphics, logos and software - belongs to BrightFritexium or its licensors. You may view and use it for personal, non-commercial purposes only.',
+      p: 'All content on this site - text, graphics, logos and software - belongs to Dominion Valnex or its licensors. You may view and use it for personal, non-commercial purposes only.',
     },
     {
       h: '8. No financial advice',
@@ -39,7 +39,7 @@ const CONTENT = {
     },
     {
       h: '9. Limitation of liability',
-      p: 'To the maximum extent permitted by law, BrightFritexium is not liable for losses arising from market movements, your use of the service, or events outside our reasonable control. Nothing in these terms limits liability for fraud or for anything that cannot be limited by Australian law.',
+      p: 'To the maximum extent permitted by law, Dominion Valnex is not liable for losses arising from market movements, your use of the service, or events outside our reasonable control. Nothing in these terms limits liability for fraud or for anything that cannot be limited by Australian law.',
     },
     {
       h: '10. Changes and termination',

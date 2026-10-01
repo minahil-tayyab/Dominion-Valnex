@@ -4,15 +4,15 @@ import { SITE } from '../data/content.js';
 
 export default function SignUp() {
   useMeta({
-    title: 'Sign Up | Open a BrightFritexium Account Today',
+    title: 'Sign Up | Open a Dominion Valnex Account Today',
     description:
-      'Open your BrightFritexium account in minutes. Join 31,000+ members, fund from A$250 and let managed vaults do the heavy lifting.',
+      'Open your Dominion Valnex account in minutes. Join 31,000+ members, fund from A$250 and let managed vaults do the heavy lifting.',
     path: '/sign-up',
     keywords: [
-      'BrightFritexium sign up',
+      'Dominion Valnex sign up',
       'open crypto account Australia',
       'digital wealth registration',
-      'BrightFritexium register',
+      'Dominion Valnex register',
     ],
   });
 
@@ -23,7 +23,7 @@ export default function SignUp() {
       </div>
       <div className="container" style={{ maxWidth: 520 }}>
         <h1 className="section-title" style={{ textAlign: 'center', fontSize: 28, marginBottom: 32 }}>
-          Open your BrightFritexium account
+          Open your Dominion Valnex account
         </h1>
         <div className="terminal">
           <div className="terminal__bar">
@@ -32,7 +32,7 @@ export default function SignUp() {
               <span className="t--a" />
               <span className="t--g" />
             </span>
-            brightfritexium - sign up
+            dominionvalnex - sign up
           </div>
           <div className="terminal__body">
             <RegistrationForm idPrefix="signup" />

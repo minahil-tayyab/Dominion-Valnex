@@ -7,11 +7,11 @@ import { SITE } from '../data/content.js';
 
 export default function Faqs() {
   useMeta({
-    title: 'FAQ | BrightFritexium - Your Questions, Answered Plainly',
+    title: 'FAQ | Dominion Valnex - Your Questions, Answered Plainly',
     description:
-      'Deposits, withdrawals, security, KYC, fees and more - the most common BrightFritexium questions answered in plain English.',
+      'Deposits, withdrawals, security, KYC, fees and more - the most common Dominion Valnex questions answered in plain English.',
     path: '/faq',
-    keywords: ['BrightFritexium FAQ', 'crypto platform questions', 'minimum deposit Australia'],
+    keywords: ['Dominion Valnex FAQ', 'crypto platform questions', 'minimum deposit Australia'],
   });
 
   return (
@@ -34,7 +34,7 @@ export default function Faqs() {
           <p className="section-lead" style={{ marginBottom: 20 }}>
             Still curious? Email {SITE.email} - a human replies within one business day.
           </p>
-          <Link className="btn btn--cyan" to="/sign-up">
+          <Link className="btn btn--brand" to="/sign-up">
             Sign Up now
           </Link>
         </Reveal>

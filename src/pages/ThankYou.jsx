@@ -10,10 +10,10 @@ const NEXT_STEPS = [
 
 export default function ThankYou() {
   useMeta({
-    title: 'Thank You | BrightFritexium - Account Request Received',
-    description: 'Your BrightFritexium account request has been received. Here is what happens next.',
+    title: 'Thank You | Dominion Valnex - Account Request Received',
+    description: 'Your Dominion Valnex account request has been received. Here is what happens next.',
     path: '/thank-you',
-    keywords: ['BrightFritexium account created', 'BrightFritexium next steps'],
+    keywords: ['Dominion Valnex account created', 'Dominion Valnex next steps'],
   });
 
   return (
@@ -30,7 +30,7 @@ export default function ThankYou() {
             Account request received
           </h1>
           <p className="card__text">
-            Thank you for choosing BrightFritexium. Your details are on their way to our
+            Thank you for choosing Dominion Valnex. Your details are on their way to our
             onboarding team. What happens next:
           </p>
           <ul className="thankyou__list">
@@ -41,7 +41,7 @@ export default function ThankYou() {
               </li>
             ))}
           </ul>
-          <Link className="btn btn--cyan" to="/" style={{ marginTop: 24 }}>
+          <Link className="btn btn--brand" to="/" style={{ marginTop: 24 }}>
             Back to the homepage
           </Link>
         </div>

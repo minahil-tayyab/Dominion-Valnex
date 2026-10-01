@@ -17,9 +17,9 @@ import FinalCta from '../sections/FinalCta.jsx';
 
 export default function Home() {
   useMeta({
-    title: 'BrightFritexium: Secure Digital Wealth Platform for Australia',
+    title: 'Dominion Valnex: Secure Digital Wealth Platform for Australia',
     description:
-      "BrightFritexium is Australia's secure digital wealth platform. Segregated vaults, cold storage, managed portfolios and staking - protected at every layer.",
+      "Dominion Valnex is Australia's secure digital wealth platform. Segregated vaults, cold storage, managed portfolios and staking - protected at every layer.",
     path: '/',
     keywords: [
       'crypto investing Australia',

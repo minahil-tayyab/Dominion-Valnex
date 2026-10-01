@@ -29,7 +29,7 @@ export default function Hero() {
             </div>
 
             <div className="hero__cta">
-              <Link className="btn btn--cyan" to={HERO.ctaPrimary.to}>
+              <Link className="btn btn--brand" to={HERO.ctaPrimary.to}>
                 {HERO.ctaPrimary.label}
                 <Icon name="arrow-right" size={17} />
               </Link>
@@ -65,7 +65,7 @@ export default function Hero() {
                   <span className="t--a" />
                   <span className="t--g" />
                 </span>
-                brightfritexium - create account
+                dominionvalnex - create account
               </div>
               <div className="terminal__body">
                 <RegistrationForm

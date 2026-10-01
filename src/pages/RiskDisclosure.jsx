@@ -3,7 +3,7 @@ import LegalPage from '../components/LegalPage.jsx';
 const CONTENT = {
   title: 'Risk Disclosure',
   updated: 'Last updated: September 2026',
-  keywords: ['BrightFritexium risk disclosure', 'crypto investment risk Australia'],
+  keywords: ['Dominion Valnex risk disclosure', 'crypto investment risk Australia'],
   sections: [
     {
       h: '1. Capital at risk',
@@ -19,7 +19,7 @@ const CONTENT = {
     },
     {
       h: '4. Regulatory status',
-      p: 'Crypto asset services in Australia are subject to evolving regulation under ASIC and AUSTRAC rules. BrightFritexium operates with regulated custodial partners and audited controls, but crypto assets themselves remain largely unregulated instruments. Rules may change and affect your holdings.',
+      p: 'Crypto asset services in Australia are subject to evolving regulation under ASIC and AUSTRAC rules. Dominion Valnex operates with regulated custodial partners and audited controls, but crypto assets themselves remain largely unregulated instruments. Rules may change and affect your holdings.',
     },
     {
       h: '5. Platform and technology risks',

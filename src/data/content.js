@@ -1,11 +1,11 @@
-// All site copy for BrightFritexium - single source of truth.
-// Keyword: BrightFritexium. Target market: Australia.
+// All site copy for Dominion Valnex - single source of truth.
+// Keyword: Dominion Valnex. Target market: Australia.
 
 export const SITE = {
-  name: 'BrightFritexium',
-  url: 'https://brightfritexium.io/',
-  email: 'support@brightfritexium.io',
-  offerName: 'BrightFritexium-Site',
+  name: 'Dominion Valnex',
+  url: 'https://dominionvalnex-au.com/',
+  email: 'support@dominionvalnex-au.com',
+  offerName: 'DominionValnex-Site',
   formEndpoint: 'https://apexai-experts.com/homeMailAction.php',
   tagline: 'Digital wealth management, built on institutional-grade security',
 };
@@ -48,8 +48,8 @@ export const MARKET_TICKER = [
 
 // Indicative allocation of the flagship Balanced vault.
 export const ALLOCATION = [
-  { label: 'Bitcoin', pct: 40, color: '#0896c9' },
-  { label: 'Ethereum', pct: 30, color: '#0db4e8' },
+  { label: 'Bitcoin', pct: 40, color: '#1d4ed8' },
+  { label: 'Ethereum', pct: 30, color: '#3b82f6' },
   { label: 'Stablecoins', pct: 15, color: '#7dd3fc' },
   { label: 'Alt coins', pct: 10, color: '#d99a06' },
   { label: 'Cash reserve', pct: 5, color: '#94a3b8' },
@@ -176,7 +176,7 @@ export const TRANSPARENCY = {
 
 export const ANALYST = {
   title: 'Two minds on every move',
-  lead: 'BrightFritexium pairs a market-scanning engine with human judgement - so no position is taken on automation alone.',
+  lead: 'Dominion Valnex pairs a market-scanning engine with human judgement - so no position is taken on automation alone.',
   items: [
     {
       icon: 'cpu',
@@ -234,7 +234,7 @@ export const FEATURES = {
 };
 
 export const CTA_BAND = {
-  title: 'Open your BrightFritexium account today',
+  title: 'Open your Dominion Valnex account today',
   lead: 'Registration takes two minutes. Your capital stays protected from the very first dollar.',
   cta: { label: 'Sign Up now', to: '/sign-up' },
   note: 'Capital at risk. Crypto assets are volatile and past performance is no guide to future returns.',
@@ -307,7 +307,7 @@ export const FAQS = [
     a: 'The form takes about two minutes. Identity verification usually completes within the same day, and you can fund your account as soon as it is approved.',
   },
   {
-    q: 'What fees does BrightFritexium charge?',
+    q: 'What fees does Dominion Valnex charge?',
     a: 'Opening an account is free and there are no hidden charges. Fees are shown transparently before you commit to any product - full details are in our Terms of Use.',
   },
   {
@@ -339,7 +339,7 @@ export const FAQS = [
     a: 'Our market-scanning engine flags opportunities and qualified analysts approve them against your risk profile. You always keep the final say.',
   },
   {
-    q: 'Is BrightFritexium regulated?',
+    q: 'Is Dominion Valnex regulated?',
     a: 'We operate under ASIC-regulated security standards with regulated custodians and audited controls. Full details are published in our Risk Disclosure.',
   },
   {
@@ -349,7 +349,7 @@ export const FAQS = [
 ];
 
 export const BENEFITS = {
-  title: 'Why members stay with BrightFritexium',
+  title: 'Why members stay with Dominion Valnex',
   lead: 'Modern traders choose us for protection, clarity, AI tools and a clean interface.',
   items: [
     {
@@ -463,7 +463,7 @@ export const RATING = {
 
 export const FOOTER = {
   blurb:
-    'BrightFritexium is a digital wealth platform for verified Australian residents. Segregated vaults, cold storage and audited controls - protected at every layer.',
+    'Dominion Valnex is a digital wealth platform for verified Australian residents. Segregated vaults, cold storage and audited controls - protected at every layer.',
   legal: [
     { label: 'Privacy Policy', to: '/privacy-policy' },
     { label: 'Terms of Use', to: '/terms-of-use' },
@@ -476,7 +476,7 @@ export const FOOTER = {
 export const CONTACTS = {
   title: 'Talk to a human',
   lead: 'Questions before you join? Our Australia-based support team is online Monday to Friday, 9:00-18:00 AEST.',
-  email: 'support@brightfritexium.io',
+  email: 'support@dominionvalnex-au.com',
   support: 'Mon-Fri 9:00-18:00 AEST',
   security: 'Security issues monitored 24/7',
 };

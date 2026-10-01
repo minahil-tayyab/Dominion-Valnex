@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://brightfritexium.io/sitemap.xml
+Sitemap: https://dominionvalnex-au.com/sitemap.xml

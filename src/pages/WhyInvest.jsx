@@ -6,11 +6,11 @@ import { SECURITY, FEATURES } from '../data/content.js';
 
 export default function WhyInvest() {
   useMeta({
-    title: 'Why Invest | BrightFritexium - Protection at Every Layer',
+    title: 'Why Invest | Dominion Valnex - Protection at Every Layer',
     description:
-      'Segregated vaults, regulated custodians, cold storage and audited controls - see why Australian members choose BrightFritexium for digital wealth.',
+      'Segregated vaults, regulated custodians, cold storage and audited controls - see why Australian members choose Dominion Valnex for digital wealth.',
     path: '/why-invest',
-    keywords: ['why invest in crypto Australia', 'secure crypto custody', 'BrightFritexium security'],
+    keywords: ['why invest in crypto Australia', 'secure crypto custody', 'Dominion Valnex security'],
   });
 
   return (
@@ -22,7 +22,7 @@ export default function WhyInvest() {
             One account, <em>guarded on every side</em>
           </h1>
           <p className="section-lead" style={{ maxWidth: 720 }}>
-            Most platforms ask you to trust them. We built BrightFritexium so you do not have
+            Most platforms ask you to trust them. We built Dominion Valnex so you do not have
             to - every layer is independently checkable.
           </p>
         </Reveal>
@@ -60,7 +60,7 @@ export default function WhyInvest() {
         </div>
 
         <Reveal style={{ textAlign: 'center', marginTop: 56 }}>
-          <Link className="btn btn--cyan" to="/sign-up">
+          <Link className="btn btn--brand" to="/sign-up">
             Sign Up now
             <Icon name="arrow-right" size={17} />
           </Link>

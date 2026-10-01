@@ -3,7 +3,7 @@ import Icon from './Icon.jsx';
 import { FAQS } from '../data/content.js';
 
 // Panel-card accordion (Austerio Smart style): rounded cards, soft shadow,
-// accent chevron that flips when open. Adapted to the dark cyan theme.
+// accent chevron that flips when open. Adapted to the dark blue theme.
 export default function FaqList({ items = FAQS }) {
   const [openIndex, setOpenIndex] = useState(0);
 

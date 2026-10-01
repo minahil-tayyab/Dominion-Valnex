@@ -29,8 +29,8 @@ export default function Portfolio() {
             <svg viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true">
               <defs>
                 <linearGradient id="area-fill" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stopColor="#0db4e8" stopOpacity="0.22" />
-                  <stop offset="1" stopColor="#0db4e8" stopOpacity="0" />
+                  <stop offset="0" stopColor="#3b82f6" stopOpacity="0.22" />
+                  <stop offset="1" stopColor="#3b82f6" stopOpacity="0" />
                 </linearGradient>
               </defs>
               {[30, 60, 90].map((y) => (

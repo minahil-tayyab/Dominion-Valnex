@@ -31,7 +31,7 @@ export default function ThreeSteps() {
                   <span className="t--a" />
                   <span className="t--g" />
                 </span>
-                brightfritexium - create account
+                dominionvalnex - create account
               </div>
               <div className="terminal__body">
                 <RegistrationForm

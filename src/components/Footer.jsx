@@ -12,7 +12,7 @@ export default function Footer() {
           <div>
             <Link to="/" className="logo">
               <Logo />
-              <span className="logo__text">BrightFritexium</span>
+              <span className="logo__text">Dominion Valnex</span>
             </Link>
             <p className="footer__blurb">{FOOTER.blurb}</p>
           </div>
@@ -64,7 +64,7 @@ export default function Footer() {
 
         <div className="footer__bottom">
           <p className="footer__disclaimer">{FOOTER.disclaimer}</p>
-          <p className="footer__copyright">Copyright 2026 © BrightFritexium. All rights reserved.</p>
+          <p className="footer__copyright">Copyright 2026 © Dominion Valnex. All rights reserved.</p>
         </div>
       </div>
     </footer>

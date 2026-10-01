@@ -59,7 +59,7 @@ export default function Calculator() {
                     value={s.value}
                     onChange={(e) => s.set(Number(e.target.value))}
                     style={{
-                      background: `linear-gradient(90deg, var(--cyan) ${pct}%, var(--surface-2) ${pct}%)`,
+                      background: `linear-gradient(90deg, var(--brand) ${pct}%, var(--surface-2) ${pct}%)`,
                     }}
                   />
                 </div>
@@ -73,7 +73,7 @@ export default function Calculator() {
             <span className="calc__output-sub">
               With {aud(monthly)} reinvested · {aud(income)}/mo
             </span>
-            <Link className="btn btn--cyan calc__cta" to="/sign-up">
+            <Link className="btn btn--brand calc__cta" to="/sign-up">
               Sign Up now
               <Icon name="arrow-right" size={17} />
             </Link>

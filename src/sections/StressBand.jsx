@@ -17,7 +17,7 @@ export default function StressBand() {
           <Reveal className="stress__copy">
             <h2 className="section-title">{STRESS_BAND.title}</h2>
             <p className="section-lead">{STRESS_BAND.copy}</p>
-            <Link className="btn btn--cyan" to={STRESS_BAND.cta.to}>
+            <Link className="btn btn--brand" to={STRESS_BAND.cta.to}>
               {STRESS_BAND.cta.label}
               <Icon name="arrow-right" size={17} />
             </Link>

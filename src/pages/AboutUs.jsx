@@ -25,11 +25,11 @@ const PILLARS = [
 
 export default function AboutUs() {
   useMeta({
-    title: 'About Us | BrightFritexium - Secure Digital Wealth for Australia',
+    title: 'About Us | Dominion Valnex - Secure Digital Wealth for Australia',
     description:
-      'BrightFritexium was built to make digital wealth structured, secure and understandable - for everyone in Australia, not just insiders.',
+      'Dominion Valnex was built to make digital wealth structured, secure and understandable - for everyone in Australia, not just insiders.',
     path: '/about-us',
-    keywords: ['about BrightFritexium', 'Australian digital wealth company', 'secure crypto platform Australia'],
+    keywords: ['about Dominion Valnex', 'Australian digital wealth company', 'secure crypto platform Australia'],
   });
 
   return (
@@ -41,7 +41,7 @@ export default function AboutUs() {
             Digital wealth should feel <em>safe, simple and bright</em> - for everyone
           </h1>
           <p className="section-lead" style={{ maxWidth: 720 }}>
-            BrightFritexium was founded on a simple frustration: crypto platforms were either
+            Dominion Valnex was founded on a simple frustration: crypto platforms were either
             complicated casinos or faceless apps. We built the platform we wished existed -
             structured vaults, regulated custodians and copy a normal person can actually read.
           </p>
@@ -74,8 +74,8 @@ export default function AboutUs() {
         </div>
 
         <Reveal style={{ textAlign: 'center', marginTop: 56 }}>
-          <Link className="btn btn--cyan" to="/sign-up">
-            Join BrightFritexium
+          <Link className="btn btn--brand" to="/sign-up">
+            Join Dominion Valnex
             <Icon name="arrow-right" size={17} />
           </Link>
         </Reveal>

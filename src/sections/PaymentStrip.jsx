@@ -47,7 +47,7 @@ const MARKS = {
     </svg>
   ),
   'Bank transfer': (
-    <svg viewBox="0 0 24 24" fill="none" stroke="#0896c9" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M3 10l9-6 9 6" />
       <path d="M5 10v8M10 10v8M14 10v8M19 10v8" />
       <path d="M3 20h18" />

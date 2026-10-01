@@ -13,11 +13,11 @@ const CARDS = [
 
 export default function Contacts() {
   useMeta({
-    title: 'Contact Us | BrightFritexium - Talk to a Human',
+    title: 'Contact Us | Dominion Valnex - Talk to a Human',
     description:
-      'Questions about BrightFritexium? Email our Australia-based support team - real humans reply within one business day.',
+      'Questions about Dominion Valnex? Email our Australia-based support team - real humans reply within one business day.',
     path: '/contact-us',
-    keywords: ['contact BrightFritexium', 'BrightFritexium support', 'crypto platform help Australia'],
+    keywords: ['contact Dominion Valnex', 'Dominion Valnex support', 'crypto platform help Australia'],
   });
 
   return (
@@ -71,7 +71,7 @@ export default function Contacts() {
                   <span className="t--a" />
                   <span className="t--g" />
                 </span>
-                brightfritexium - contact
+                dominionvalnex - contact
               </div>
               <div className="terminal__body">
                 <RegistrationForm

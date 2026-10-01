@@ -271,11 +271,11 @@ export default function RegistrationForm({
             />
             <span>
               I have read and agree to the{' '}
-              <Link to="/privacy-policy" style={{ color: '#05769f', textDecoration: 'underline' }}>
+              <Link to="/privacy-policy" style={{ color: '#1e3a8a', textDecoration: 'underline' }}>
                 Privacy Policy
               </Link>{' '}
               and{' '}
-              <Link to="/terms-of-use" style={{ color: '#05769f', textDecoration: 'underline' }}>
+              <Link to="/terms-of-use" style={{ color: '#1e3a8a', textDecoration: 'underline' }}>
                 Terms &amp; Conditions
               </Link>
               .
@@ -285,7 +285,7 @@ export default function RegistrationForm({
         </div>
       )}
 
-      <button className="btn btn--cyan" type="submit" disabled={submitting}>
+      <button className="btn btn--brand" type="submit" disabled={submitting}>
         {submitting ? 'Submitting…' : buttonLabel}
       </button>
 

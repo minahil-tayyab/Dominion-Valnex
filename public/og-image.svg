@@ -5,23 +5,22 @@
       <stop offset="1" stop-color="#e8f1f9"/>
     </linearGradient>
     <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0db4e8"/>
-      <stop offset="1" stop-color="#05769f"/>
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#bg)"/>
-  <circle cx="1050" cy="120" r="280" fill="#0db4e8" opacity="0.08"/>
-  <circle cx="150" cy="540" r="260" fill="#05769f" opacity="0.08"/>
+  <circle cx="1050" cy="120" r="280" fill="#3b82f6" opacity="0.08"/>
+  <circle cx="150" cy="540" r="260" fill="#1e3a8a" opacity="0.08"/>
   <g transform="translate(110 120)">
     <rect width="88" height="88" rx="22" fill="#0a1120" stroke="#1d2b45" stroke-width="3"/>
     <path d="M30 26v37" fill="none" stroke="url(#brand)" stroke-width="6.5" stroke-linecap="round"/>
-    <path d="M30 26h12.4a9 9 0 0 1 0 18H30" fill="none" stroke="url(#brand)" stroke-width="6.5" stroke-linecap="round"/>
-    <path d="M30 44h15.1a9.6 9.6 0 0 1 0 19.2H30" fill="none" stroke="url(#brand)" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M30 26h12.4a18.5 18.5 0 0 1 0 37H30" fill="none" stroke="url(#brand)" stroke-width="6.5" stroke-linecap="round"/>
     <circle cx="72" cy="18" r="3.8" fill="#fbbf24"/>
   </g>
-  <text x="110" y="300" font-family="Sora, Arial, sans-serif" font-size="72" font-weight="800" fill="#0d1520">BrightFritexium</text>
+  <text x="110" y="300" font-family="Sora, Arial, sans-serif" font-size="72" font-weight="800" fill="#0d1520">Dominion Valnex</text>
   <text x="110" y="360" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="34" fill="#55677e">Secure digital wealth for Australia</text>
   <rect x="110" y="420" width="360" height="72" rx="36" fill="url(#brand)"/>
-  <text x="290" y="467" font-family="Sora, Arial, sans-serif" font-size="28" font-weight="700" fill="#04121a" text-anchor="middle">Sign Up now</text>
+  <text x="290" y="467" font-family="Sora, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">Sign Up now</text>
   <text x="110" y="560" font-family="'IBM Plex Mono', monospace" font-size="20" fill="#55677e">ASIC-regulated security · Segregated vaults · Cold storage</text>
 </svg>

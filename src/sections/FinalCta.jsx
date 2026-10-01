@@ -12,7 +12,7 @@ export default function FinalCta() {
           <p className="section-lead">
             Open your account in two minutes and start trading with confidence.
           </p>
-          <Link className="btn btn--cyan" to={CTA_BAND.cta.to}>
+          <Link className="btn btn--brand" to={CTA_BAND.cta.to}>
             {CTA_BAND.cta.label}
             <Icon name="arrow-right" size={17} />
           </Link>

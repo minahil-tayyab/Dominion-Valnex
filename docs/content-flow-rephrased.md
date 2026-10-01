@@ -1,11 +1,11 @@
-# BrightFritexium — content flow (inspired by groeix.net, fully rephrased)
+# Dominion Valnex — content flow (inspired by groeix.net, fully rephrased)
 
 Flow order + original copy. Ready to apply to the site.
 
 ---
 
 ## 1. Header / Navigation
-- Logo: BrightFritexium
+- Logo: Dominion Valnex
 - Menu: Home, Platform, Promotions, Contact, Support
 - CTA: Sign Up now (desktop + mobile menu)
 
@@ -23,7 +23,7 @@ Flow order + original copy. Ready to apply to the site.
 - A$440m transaction turnover
 - 100+ countries served
 
-## 4. "Why members stay with BrightFritexium"
+## 4. "Why members stay with Dominion Valnex"
 - Intro: today's traders pick us for security, clarity, AI tools and a clean interface.
 - Six cards: Bank-grade protection · Trading that fits you · Smarter AI tools · Automation that runs around the clock · Signals you can act on · An interface that never fights you
 - CTA: Sign Up now
@@ -89,7 +89,7 @@ Flow order + original copy. Ready to apply to the site.
 - Legal: Privacy Policy, Terms of Use, Risk Disclosure
 - Tagline: "Your dependable partner in trading."
 - Risk disclaimer: information on this site is not responsible for trading losses; trading carries risk; seek advice; only invest what you can afford to lose; forex, CFDs and crypto may not suit everyone.
-- © 2026 BrightFritexium. All rights reserved.
+- © 2026 Dominion Valnex. All rights reserved.
 
 ## 16. Repeated lead form block
 - Same notice, four fields, Create Account, consent links, payment icons.

@@ -68,8 +68,8 @@ function LiveChart() {
       <svg viewBox="0 0 300 120" preserveAspectRatio="none">
         <defs>
           <linearGradient id="live-fill" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#0db4e8" stopOpacity="0.25" />
-            <stop offset="1" stopColor="#0db4e8" stopOpacity="0" />
+            <stop offset="0" stopColor="#3b82f6" stopOpacity="0.25" />
+            <stop offset="1" stopColor="#3b82f6" stopOpacity="0" />
           </linearGradient>
         </defs>
         {[30, 60, 90].map((y) => (
@@ -106,7 +106,7 @@ export default function Benefits() {
               </Reveal>
             ))}
             <Reveal className="benefits__cta" delay={300}>
-              <Link className="btn btn--cyan" to="/sign-up">
+              <Link className="btn btn--brand" to="/sign-up">
                 Sign Up now
                 <Icon name="arrow-right" size={17} />
               </Link>

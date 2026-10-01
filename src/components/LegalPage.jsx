@@ -13,10 +13,10 @@ const slugify = (s) =>
 
 export default function LegalPage({ content, path }) {
   useMeta({
-    title: content.seoTitle || `${content.title} | BrightFritexium`,
+    title: content.seoTitle || `${content.title} | Dominion Valnex`,
     description:
       content.description ||
-      `${content.title} for the BrightFritexium digital wealth platform - secure crypto investing for Australia.`,
+      `${content.title} for the Dominion Valnex digital wealth platform - secure crypto investing for Australia.`,
     path,
     keywords: content.keywords || [],
   });
