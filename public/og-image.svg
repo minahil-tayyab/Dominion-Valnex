@@ -19,7 +19,7 @@
     <circle cx="72" cy="18" r="3.8" fill="#fbbf24"/>
   </g>
   <text x="110" y="300" font-family="Sora, Arial, sans-serif" font-size="72" font-weight="800" fill="#0d1520">Dominion Valnex</text>
-  <text x="110" y="360" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="34" fill="#55677e">Secure digital wealth for Australia</text>
+  <text x="110" y="360" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="34" fill="#55677e">AI trading platform for Australians</text>
   <rect x="110" y="420" width="360" height="72" rx="36" fill="url(#brand)"/>
   <text x="290" y="467" font-family="Sora, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">Sign Up now</text>
   <text x="110" y="560" font-family="'IBM Plex Mono', monospace" font-size="20" fill="#55677e">ASIC-regulated security · Segregated vaults · Cold storage</text>

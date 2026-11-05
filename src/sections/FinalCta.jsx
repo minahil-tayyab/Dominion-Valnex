@@ -1,25 +1,24 @@
-import { Link } from 'react-router';
 import Reveal from '../components/Reveal.jsx';
-import Icon from '../components/Icon.jsx';
+import RegistrationForm from '../components/RegistrationForm.jsx';
 import { CTA_BAND } from '../data/content.js';
 
+// Final CTA with a repeated registration form - the second conversion point.
 export default function FinalCta() {
   return (
     <section className="section section--deep final-cta">
       <div className="container">
         <Reveal className="cta-band__inner">
-          <h2 className="section-title">Ready when you are</h2>
-          <p className="section-lead">
-            Open your account in two minutes and start trading with confidence.
-          </p>
-          <Link className="btn btn--brand" to={CTA_BAND.cta.to}>
-            {CTA_BAND.cta.label}
-            <Icon name="arrow-right" size={17} />
-          </Link>
-          <p className="form__note cta-band__note">{CTA_BAND.note}</p>
+          <h2 className="section-title">{CTA_BAND.title}</h2>
+          <p className="section-lead">{CTA_BAND.lead}</p>
+          <div className="final-cta__form-card">
+            <RegistrationForm
+              idPrefix="final"
+              notice=""
+              buttonLabel={CTA_BAND.cta.label}
+            />
+          </div>
         </Reveal>
       </div>
     </section>
   );
 }
-

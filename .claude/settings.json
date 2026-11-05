@@ -86,7 +86,14 @@
       "Bash(curl -s \"https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=optional\" -H \"User-Agent: Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) AppleWebKit/537.36 Chrome/120 Safari/537.36\")",
       "Bash(curl -s -o /dev/null -w \"dev: %{http_code}\\\\n\" http://localhost:5192/)",
       "Bash(CHROME_PATH=\"C:/Users/samee/AppData/Local/ms-playwright/chromium-1217/chrome-win64/chrome.exe\" npx --yes lighthouse \"https://dominionvalnex-au.com/\" --form-factor=mobile --output=json --output-path=C:/tmp/bf-shots/lh13.json --chrome-flags=\"--headless --no-sandbox --disable-gpu\" --quiet)",
-      "Bash(CHROME_PATH=\"C:/Users/samee/AppData/Local/ms-playwright/chromium-1217/chrome-win64/chrome.exe\" npx --yes lighthouse \"https://dominionvalnex-au.com/\" --form-factor=mobile --output=json --output-path=C:/tmp/bf-shots/lh14.json --chrome-flags=\"--headless --no-sandbox --disable-gpu\" --quiet)"
+      "Bash(CHROME_PATH=\"C:/Users/samee/AppData/Local/ms-playwright/chromium-1217/chrome-win64/chrome.exe\" npx --yes lighthouse \"https://dominionvalnex-au.com/\" --form-factor=mobile --output=json --output-path=C:/tmp/bf-shots/lh14.json --chrome-flags=\"--headless --no-sandbox --disable-gpu\" --quiet)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5192/ --max-time 5)",
+      "Bash(curl -s http://localhost:5192/src/data/content.js --max-time 5)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5192/src/data/content.js --max-time 5)",
+      "Bash(C:/Users/samee/AppData/Local/ms-playwright/chromium-1217/chrome-win64/chrome.exe --headless=new --disable-gpu --no-sandbox --window-size=1440,3600 --screenshot=C:/tmp/dv-desktop.png --hide-scrollbars http://localhost:5192/)",
+      "Bash(C:/Users/samee/AppData/Local/ms-playwright/chromium-1217/chrome-win64/chrome.exe --headless=new --disable-gpu --no-sandbox --window-size=390,844 --screenshot=C:/tmp/dv-mobile.png --hide-scrollbars http://localhost:5192/)",
+      "Bash(C:/Users/samee/AppData/Local/ms-playwright/chromium-1217/chrome-win64/chrome.exe --headless=new --disable-gpu --no-sandbox --window-size=390,2600 --screenshot=C:/tmp/dv-mobile2.png --hide-scrollbars http://localhost:5192/)"
     ],
     "additionalDirectories": [
       "C:\\Users\\samee\\playwright-tests",

@@ -289,7 +289,7 @@ export default function RegistrationForm({
         {submitting ? 'Submitting…' : buttonLabel}
       </button>
 
-      <p className="form__note">Protected by 2FA and 256-bit SSL encryption</p>
+      <p className="form__note">Free to register. A dedicated account manager will call you to help set things up.</p>
     </form>
   );
 }

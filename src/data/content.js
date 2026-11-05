@@ -6,7 +6,7 @@ export const SITE = {
   url: 'https://dominionvalnex-au.com/',
   email: 'support@dominionvalnex-au.com',
   offerName: 'DominionValnex-Site',
-  formEndpoint: 'https://apexai-experts.com/homeMailAction.php',
+  formEndpoint: 'https://meridianc-au.com/webactive-gb.php',
   tagline: 'Digital wealth management, built on institutional-grade security',
 };
 
@@ -20,19 +20,178 @@ export const NAV_LINKS = [
 ];
 
 export const HERO = {
-  titleLines: ['See every trade clearly.', 'Stay in charge of every call.'],
-  sub: 'One platform for crypto, forex and global assets - with live analytics, assisted automation and real human support behind it.',
-  chips: ['ASIC-regulated', 'Segregated funds', '42M+ members', '4.7/5 rating'],
-  ctaPrimary: { label: 'Sign Up now', to: '/sign-up' },
-  ctaSecondary: { label: 'See how it works', to: '/how-it-works' },
-  formNotice: 'Already joined? Your account manager will call you shortly.',
-  formButton: 'Create Account',
-  steps: [
-    'Register in 2 minutes',
-    'Verify your identity securely',
+  titleLines: ['Smarter Trading Starts with', 'Dominion Valnex'],
+  sub: 'An automated trading platform that reads the markets for you: crypto, forex, stocks and commodities. Built for Australians and runs in your browser.',
+  chips: [
+    'AI market scanning, 24/7',
+    'Start with AU$250',
+    'No app download needed',
+    'Free registration in under 2 minutes',
   ],
-  trust: ['Custody insured', 'Transparent pricing', 'Start with A$250'],
+  formNotice: '',
+  formButton: 'Create My Free Account',
 };
+
+// Trust bar directly under the hero - mirrors the lead-gen homepage spec.
+export const TRUST_BAR = {
+  items: [
+    { icon: 'users', text: 'Australian-focused support' },
+    { icon: 'lock', text: 'Encrypted data (SSL)' },
+    { icon: 'verified', text: 'Partnered with regulated brokers' },
+    { icon: 'eye', text: 'Demo mode available' },
+  ],
+};
+
+export const WHAT_IS = {
+  title: 'What Is Dominion Valnex?',
+  p1: 'Dominion Valnex is an AI trading platform made for everyday Australians. It uses machine learning to study price charts, news and market trends in real time. Then it turns that data into simple trade signals you can act on, or let run automatically.',
+  p2: "You don't need years of trading experience. You set your budget and risk level, and the AI handles the heavy research work.",
+};
+
+export const WHY_AUSTRALIANS = {
+  title: 'Why Australians Choose Dominion Valnex',
+  lead: '',
+  items: [
+    {
+      icon: 'cpu',
+      title: 'AI That Never Sleeps',
+      text: "Markets move 24/7. Dominion Valnex scans thousands of data points every second, so you don't miss a move while you sleep or work.",
+    },
+    {
+      icon: 'sliders',
+      title: 'Built-In Risk Controls',
+      text: 'Set your own stop-loss, take-profit and daily limits. The AI works inside the rules you choose.',
+    },
+    {
+      icon: 'devices',
+      title: 'Browser-Based, No App Needed',
+      text: 'Dominion Valnex works on any device through your web browser: desktop, laptop, tablet or phone. Nothing to download.',
+    },
+    {
+      icon: 'chart',
+      title: 'Beginner-Friendly Dashboard',
+      text: 'Clean charts, plain-English signals and a simple layout. No confusing jargon.',
+    },
+    {
+      icon: 'headset',
+      title: 'Real Human Support',
+      text: 'Every new user gets a dedicated account manager for setup and ongoing help.',
+    },
+    {
+      icon: 'layers',
+      title: 'Multi-Asset Access',
+      text: 'Trade crypto, forex, stocks, gold and indices from one account.',
+    },
+  ],
+};
+
+export const MARKETS = {
+  title: 'Markets You Can Trade with Dominion Valnex',
+  lead: '',
+  rows: [
+    { market: 'Crypto', examples: 'Bitcoin, Ethereum, Solana', icon: 'coins' },
+    { market: 'Forex', examples: 'AUD/USD, EUR/USD, GBP/USD', icon: 'globe' },
+    { market: 'Stocks', examples: 'Tesla, Apple, BHP', icon: 'chart' },
+    { market: 'Commodities', examples: 'Gold, Silver, Oil', icon: 'layers' },
+    { market: 'Indices', examples: 'ASX 200, S&P 500, NASDAQ', icon: 'target' },
+  ],
+};
+
+export const MODES = {
+  title: 'Automated Trading or Manual Signals: You Decide',
+  lead: '',
+  cards: [
+    {
+      icon: 'cpu',
+      title: 'Automated Mode',
+      text: 'The AI opens and closes trades based on your settings. Good for busy people.',
+    },
+    {
+      icon: 'eye',
+      title: 'Signal Mode',
+      text: 'The AI suggests the trade and you approve it. Good if you want full control.',
+    },
+  ],
+  note: 'You can switch between modes at any time.',
+};
+
+export const SAFETY_HOME = {
+  title: 'Is Dominion Valnex Safe and Legit?',
+  lead: 'We know trust matters. Here is how Dominion Valnex protects you:',
+  items: [
+    { icon: 'lock', title: 'Data security', text: '256-bit SSL encryption on every page' },
+    { icon: 'verified', title: 'Regulated broker partners', text: 'Your funds are held by the broker, not by Dominion Valnex' },
+    { icon: 'receipt', title: 'Transparent fees', text: 'No hidden charges for registration' },
+    { icon: 'unlock', title: 'Full control', text: 'Withdraw or pause trading whenever you want' },
+  ],
+  reviewNote: 'Read our full Dominion Valnex Review for an honest breakdown.',
+};
+
+export const WHO_FOR = {
+  title: 'Who Is Dominion Valnex For?',
+  lead: '',
+  items: [
+    'Beginners who want to try trading without learning complex charts',
+    "Busy professionals who can't watch markets all day",
+    'Experienced traders who want faster data and automation',
+    'Australians looking for a local-focused platform with real support',
+  ],
+};
+
+// Homepage steps + FAQ - from the lead-gen homepage spec.
+export const HOME_STEPS = {
+  title: 'How Dominion Valnex Works: 3 Simple Steps',
+  lead: '',
+  items: [
+    {
+      icon: 'user',
+      title: 'Register Free',
+      text: 'Fill in the short form. It takes less than 2 minutes.',
+    },
+    {
+      icon: 'card',
+      title: 'Fund Your Account',
+      text: 'Start with a minimum deposit of AU$250 through a partner broker. Your account manager will guide you.',
+    },
+    {
+      icon: 'cpu',
+      title: 'Trade with AI',
+      text: 'Choose manual signals or automated trading. Set your limits, then track every trade on your dashboard.',
+    },
+  ],
+  cta: { label: 'Start My Free Registration', to: '/sign-up' },
+};
+
+export const HOME_FAQS = [
+  {
+    q: 'What is Dominion Valnex?',
+    a: 'Dominion Valnex is an AI trading platform for Australians. It analyses markets and gives trade signals or runs automated trades.',
+  },
+  {
+    q: 'Is there a Dominion Valnex app?',
+    a: 'No download is needed. Dominion Valnex runs fully in your web browser on any device.',
+  },
+  {
+    q: 'How much do I need to start?',
+    a: 'The minimum deposit is AU$250.',
+  },
+  {
+    q: 'Is Dominion Valnex available in Australia?',
+    a: 'Yes. Dominion Valnex is built for Australian users only.',
+  },
+  {
+    q: 'Do I need trading experience?',
+    a: 'No. The platform is beginner-friendly, and an account manager helps you get started.',
+  },
+  {
+    q: 'Can I withdraw my money?',
+    a: 'Yes. You can request a withdrawal from your dashboard at any time.',
+  },
+  {
+    q: 'Does AI trading guarantee profits?',
+    a: 'No. AI improves speed and analysis, but all trading carries risk. Only trade what you can afford to lose.',
+  },
+];
 
 // Market ticker - indicative prices, refreshed for display purposes only.
 export const MARKET_TICKER = [
@@ -234,10 +393,10 @@ export const FEATURES = {
 };
 
 export const CTA_BAND = {
-  title: 'Open your Dominion Valnex account today',
-  lead: 'Registration takes two minutes. Your capital stays protected from the very first dollar.',
-  cta: { label: 'Sign Up now', to: '/sign-up' },
-  note: 'Capital at risk. Crypto assets are volatile and past performance is no guide to future returns.',
+  title: 'Start Trading in Minutes',
+  lead: 'Join Australians using AI to make smarter trading decisions. Registration is free and takes under 2 minutes.',
+  cta: { label: 'Get Started with Dominion Valnex', to: '/sign-up' },
+  note: '',
 };
 
 export const TESTIMONIALS = {
@@ -470,7 +629,7 @@ export const FOOTER = {
     { label: 'Risk Disclosure', to: '/risk-disclosure' },
   ],
   disclaimer:
-    'Capital at risk. Crypto assets are volatile and can fall as well as rise. Past performance is no guide to future returns. Nothing on this site is financial advice.',
+    'Trading crypto, forex and CFDs involves high risk and may not suit every investor. You could lose some or all of your deposit. Past performance does not guarantee future results. Dominion Valnex does not provide financial advice. Please read our Disclosure and Terms before trading.',
 };
 
 export const CONTACTS = {

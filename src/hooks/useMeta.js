@@ -20,10 +20,10 @@ const setOrCreate = (attr, value, content) => {
 
 const BASE_KEYWORDS = [
   'Dominion Valnex',
-  'digital wealth platform',
-  'crypto investing Australia',
-  'managed portfolios',
-  'secure crypto platform',
+  'AI trading platform',
+  'automated trading Australia',
+  'trade signals',
+  'crypto forex stocks trading',
 ];
 
 export default function useMeta({ title, description, path = '/', keywords = [] }) {
