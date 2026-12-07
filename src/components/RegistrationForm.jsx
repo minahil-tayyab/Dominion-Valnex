@@ -163,6 +163,7 @@ export default function RegistrationForm({
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           offerName: SITE.offerName,
+          offerWebsite: window.location.href,
           firstName: data.firstName.trim(),
           lastName: data.lastName.trim(),
           email: data.email.trim(),
