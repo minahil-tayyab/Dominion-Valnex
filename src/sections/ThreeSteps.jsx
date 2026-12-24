@@ -1,4 +1,3 @@
-import { Link } from 'react-router';
 import Reveal from '../components/Reveal.jsx';
 import SectionHead from '../components/SectionHead.jsx';
 import Icon from '../components/Icon.jsx';
@@ -22,10 +21,15 @@ export default function ThreeSteps() {
           ))}
         </Reveal>
         <Reveal className="steps__cta">
-          <Link className="btn btn--brand" to={HOME_STEPS.cta.to}>
+          <a
+            className="btn btn--brand"
+            href={HOME_STEPS.cta.href}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             {HOME_STEPS.cta.label}
             <Icon name="arrow-right" size={17} />
-          </Link>
+          </a>
         </Reveal>
       </div>
     </section>

@@ -159,7 +159,7 @@ export const HOME_STEPS = {
       text: 'Choose manual signals or automated trading. Set your limits, then track every trade on your dashboard.',
     },
   ],
-  cta: { label: 'Start My Free Registration', to: '/sign-up' },
+  cta: { label: 'Start My Free Registration', href: 'https://vectorai360.com/' },
 };
 
 export const HOME_FAQS = [
