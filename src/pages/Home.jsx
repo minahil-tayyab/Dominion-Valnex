@@ -15,7 +15,7 @@ export default function Home() {
   useMeta({
     title: 'Dominion Valnex | AI Trading Platform for Australians, Start from AU$250',
     description:
-      'Dominion Valnex is an AI trading platform built for Australians. It scans markets 24/7, shows clear trade signals and runs in your browser, with no app needed. Register free today.',
+      'Dominion Valnex is an AI trading platform for Australians. It scans markets 24/7, shows clear trade signals and runs in your browser. Register free today.',
     path: '/',
     keywords: [
       'AI trading platform Australia',

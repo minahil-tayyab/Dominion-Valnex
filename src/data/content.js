@@ -20,7 +20,7 @@ export const NAV_LINKS = [
 ];
 
 export const HERO = {
-  titleLines: ['Smarter Trading Starts with', 'Dominion Valnex'],
+  titleLines: ['Smarter Trading Starts With', 'Dominion Valnex'],
   sub: 'An automated trading platform that reads the markets for you: crypto, forex, stocks and commodities. Built for Australians and runs in your browser.',
   chips: [
     'AI market scanning, 24/7',
@@ -86,7 +86,7 @@ export const WHY_AUSTRALIANS = {
 };
 
 export const MARKETS = {
-  title: 'Markets You Can Trade with Dominion Valnex',
+  title: 'Markets You Can Trade With Dominion Valnex',
   lead: '',
   rows: [
     { market: 'Crypto', examples: 'Bitcoin, Ethereum, Solana', icon: 'coins' },
@@ -98,7 +98,7 @@ export const MARKETS = {
 };
 
 export const MODES = {
-  title: 'Automated Trading or Manual Signals: You Decide',
+  title: 'Automated Trading Or Manual Signals: You Decide',
   lead: '',
   cards: [
     {
@@ -116,13 +116,13 @@ export const MODES = {
 };
 
 export const SAFETY_HOME = {
-  title: 'Is Dominion Valnex Safe and Legit?',
+  title: 'Is Dominion Valnex Safe And Legit?',
   lead: 'We know trust matters. Here is how Dominion Valnex protects you:',
   items: [
-    { icon: 'lock', title: 'Data security', text: '256-bit SSL encryption on every page' },
-    { icon: 'verified', title: 'Regulated broker partners', text: 'Your funds are held by the broker, not by Dominion Valnex' },
-    { icon: 'receipt', title: 'Transparent fees', text: 'No hidden charges for registration' },
-    { icon: 'unlock', title: 'Full control', text: 'Withdraw or pause trading whenever you want' },
+    { icon: 'lock', title: 'Data Security', text: '256-bit SSL encryption on every page' },
+    { icon: 'verified', title: 'Regulated Broker Partners', text: 'Your funds are held by the broker, not by Dominion Valnex' },
+    { icon: 'receipt', title: 'Transparent Fees', text: 'No hidden charges for registration' },
+    { icon: 'unlock', title: 'Full Control', text: 'Withdraw or pause trading whenever you want' },
   ],
   reviewNote: 'Read our full Dominion Valnex Review for an honest breakdown.',
 };
@@ -171,7 +171,7 @@ export const HOME_STEPS = {
     },
     {
       icon: 'cpu',
-      title: 'Trade with AI',
+      title: 'Trade With AI',
       text: 'Choose manual signals or automated trading. Set your limits, then track every trade on your dashboard.',
     },
   ],
@@ -238,37 +238,37 @@ export const STATS = [
 ];
 
 export const SECURITY = {
-  title: 'Protection woven through every layer',
+  title: 'Protection Woven Through Every Layer',
   lead: 'From the moment you register to the second a withdrawal lands in your bank, every step of your journey is protected by independent safeguards.',
   items: [
     {
       icon: 'shield-check',
-      title: 'Qualified custodians',
+      title: 'Qualified Custodians',
       text: 'Your assets sit with regulated third-party custodians - never on our own balance sheet.',
     },
     {
       icon: 'key',
-      title: 'MPC custody',
+      title: 'MPC Custody',
       text: 'Multi-party computation splits your keys across independent parties, so no single point of failure exists.',
     },
     {
       icon: 'snowflake',
-      title: 'Cold storage',
+      title: 'Cold Storage',
       text: 'The vast majority of holdings stay offline, out of reach of online threats.',
     },
     {
       icon: 'lock',
-      title: 'MFA withdrawals',
+      title: 'MFA Withdrawals',
       text: 'Every withdrawal demands multi-factor confirmation before a single dollar moves.',
     },
     {
       icon: 'eye',
-      title: 'Audited security',
+      title: 'Audited Security',
       text: 'Independent firms audit our controls and custody arrangements year-round.',
     },
     {
       icon: 'umbrella',
-      title: 'Insurance eligibility',
+      title: 'Insurance Eligibility',
       text: 'Client holdings may be eligible for insurance cover through our custodial partners.',
     },
   ],
@@ -302,37 +302,37 @@ export const CALCULATOR = {
 };
 
 export const THREE_STEPS = {
-  title: 'From signup to your first trade',
+  title: 'From Signup To Your First Trade',
   lead: 'Six steps, one clear path - registration, funding, strategy and tools, all in order.',
   items: [
     {
       icon: 'user',
-      title: 'Create your account',
+      title: 'Create Your Account',
       text: 'Just the basics - name, email and a phone number.',
     },
     {
       icon: 'mail',
-      title: 'Confirm your email',
+      title: 'Confirm Your Email',
       text: 'One click unlocks the charts, tools and dashboard.',
     },
     {
       icon: 'unlock',
-      title: 'Enter the platform',
+      title: 'Enter The Platform',
       text: 'Fund from A$250. Bigger amounts are optional, and fees are always shown first.',
     },
     {
       icon: 'card',
-      title: 'Add funds your way',
+      title: 'Add Funds Your Way',
       text: 'Bank transfer, e-wallet or card - whatever suits you.',
     },
     {
       icon: 'sliders',
-      title: 'Set your strategy',
+      title: 'Set Your Strategy',
       text: 'Pick risk levels and markets. AI signals suggest, never override.',
     },
     {
       icon: 'chart',
-      title: 'Explore the markets',
+      title: 'Explore The Markets',
       text: 'Watch live prices and plan your trades in real time.',
     },
   ],
@@ -350,59 +350,59 @@ export const TRANSPARENCY = {
 };
 
 export const ANALYST = {
-  title: 'Two minds on every move',
+  title: 'Two Minds On Every Move',
   lead: 'Dominion Valnex pairs a market-scanning engine with human judgement - so no position is taken on automation alone.',
   items: [
     {
       icon: 'cpu',
-      title: 'The engine spots what matters',
+      title: 'The Engine Spots What Matters',
       text: 'Our engine watches markets around the clock and surfaces what deserves attention.',
     },
     {
       icon: 'verified',
-      title: 'A qualified analyst reviews it',
+      title: 'A Qualified Analyst Reviews It',
       text: 'Every flagged position is checked against your risk limits before it enters your vault.',
     },
     {
       icon: 'check',
-      title: 'You stay in control',
+      title: 'You Stay In Control',
       text: 'You set your risk profile and can pause, adjust or withdraw at any time.',
     },
   ],
 };
 
 export const FEATURES = {
-  title: 'Key features of the platform',
+  title: 'Key Features Of The Platform',
   lead: 'Seven things traders ask for most - all built in from day one.',
   items: [
     {
       icon: 'cpu',
-      title: 'AI-driven stack',
+      title: 'AI-Driven Stack',
       text: 'Technology that keeps your trading fast, accurate and always on.',
     },
     {
       icon: 'card',
-      title: 'Flexible funding',
+      title: 'Flexible Funding',
       text: 'Debit cards, bank transfers and PayPal - top up however you like.',
     },
     {
       icon: 'devices',
-      title: 'Trade on any device',
+      title: 'Trade On Any Device',
       text: 'The full platform on desktop, tablet and mobile.',
     },
     {
       icon: 'target',
-      title: 'Up to 85% signal accuracy',
+      title: 'Up To 85% Signal Accuracy',
       text: 'Curated signals help you spot the moves worth acting on.',
     },
     {
       icon: 'globe',
-      title: 'Every instrument',
+      title: 'Every Instrument',
       text: 'Forex, equities, crypto and commodities in one place.',
     },
     {
       icon: 'headset',
-      title: '24/7 support',
+      title: '24/7 Support',
       text: 'Real humans on standby around the clock.',
     },
   ],
@@ -649,7 +649,7 @@ export const FOOTER = {
 };
 
 export const CONTACTS = {
-  title: 'Talk to a human',
+  title: 'Talk To A Human',
   lead: 'Questions before you join? Our Australia-based support team is online Monday to Friday, 9:00-18:00 AEST.',
   email: 'support@dominionvalnex-au.com',
   support: 'Mon-Fri 9:00-18:00 AEST',

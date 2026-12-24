@@ -6,7 +6,7 @@ export default function SignUp() {
   useMeta({
     title: 'Sign Up | Open a Dominion Valnex Account Today',
     description:
-      'Open your Dominion Valnex account in minutes. Join 31,000+ members, fund from A$250 and let managed vaults do the heavy lifting.',
+      'Open Your Dominion Valnex Account in minutes. Join 31,000+ members, fund from A$250 and let managed vaults do the heavy lifting.',
     path: '/sign-up',
     keywords: [
       'Dominion Valnex sign up',

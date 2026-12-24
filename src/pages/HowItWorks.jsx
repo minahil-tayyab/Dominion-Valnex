@@ -20,7 +20,7 @@ export default function HowItWorks() {
         <Reveal>
           <span className="section-label">How it works</span>
           <h1 className="section-title" style={{ maxWidth: 720, marginBottom: 20 }}>
-            From first click to a <em>structured portfolio</em> in three steps
+            From First Click To A <em>Structured Portfolio</em> In Three Steps
           </h1>
           <p className="section-lead" style={{ maxWidth: 720 }}>
             No spreadsheets, no jargon, no staring at charts. Dominion Valnex handles the
@@ -58,7 +58,7 @@ export default function HowItWorks() {
 
         <Reveal style={{ textAlign: 'center', marginTop: 56 }}>
           <Link className="btn btn--brand" to="/sign-up">
-            Start now - it takes 2 minutes
+            Start Now - It Takes 2 Minutes
             <Icon name="arrow-right" size={17} />
           </Link>
         </Reveal>

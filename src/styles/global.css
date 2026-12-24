@@ -3492,9 +3492,11 @@ button {
 /* ---------- 320px screens ---------- */
 
 @media (max-width: 360px) {
-  /* Hero submit button ("Create My Free Account") drops to 13px so the label
-     fits comfortably on a 320px viewport. */
-  .hero-form-card .form .btn {
+  /* Hero submit button ("Create My Free Account") and the Steps CTA
+     ("Start My Free Registration") drop to 13px so the labels fit
+     comfortably on a 320px viewport. */
+  .hero-form-card .form .btn,
+  .steps__cta .btn {
     font-size: 13px;
   }
 
@@ -3502,5 +3504,16 @@ button {
   .features .features__tile {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  /* Final CTA band: tighter left and right padding so the form card has room
+     on a 320px viewport. */
+  .final-cta .container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .final-cta .cta-band__inner {
+    padding: 36px 14px 32px;
   }
 }

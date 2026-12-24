@@ -26,7 +26,7 @@ export function AnalystFlow() {
       </div>
 
       <div className="analyst__side">
-        <span className="analyst__badge">Human analyst</span>
+        <span className="analyst__badge">Human Analyst</span>
         <span className="card__icon">
           <Icon name={human.icon} size={24} />
         </span>

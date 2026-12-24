@@ -6,8 +6,8 @@ import RegistrationForm from '../components/RegistrationForm.jsx';
 import { CONTACTS, SITE } from '../data/content.js';
 
 const CARDS = [
-  { icon: 'mail', title: 'Email us', text: SITE.email, href: `mailto:${SITE.email}` },
-  { icon: 'headset', title: 'Support hours', text: CONTACTS.support },
+  { icon: 'mail', title: 'Email Us', text: SITE.email, href: `mailto:${SITE.email}` },
+  { icon: 'headset', title: 'Support Hours', text: CONTACTS.support },
   { icon: 'lock', title: 'Security', text: CONTACTS.security },
 ];
 
@@ -76,7 +76,7 @@ export default function Contacts() {
               <div className="terminal__body">
                 <RegistrationForm
                   idPrefix="contact"
-                  title="Send us a message"
+                  title="Send Us A Message"
                   buttonLabel="Send Message"
                 />
               </div>
