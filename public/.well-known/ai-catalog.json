@@ -1,0 +1,120 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Dominion Valnex",
+    "identifier": "dominionvalnex-au.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:dominionvalnex-au.com:page:home",
+      "displayName": "Dominion Valnex Home",
+      "type": "application/xhtml+xml",
+      "url": "https://dominionvalnex-au.com/",
+      "description": "AI trading platform for Australians: market coverage, automated and signal modes, safety, and free registration.",
+      "representativeQueries": [
+        "Dominion Valnex AI trading platform",
+        "AI trading platform Australia",
+        "Dominion Valnex register free"
+      ]
+    },
+    {
+      "identifier": "urn:air:dominionvalnex-au.com:page:about",
+      "displayName": "About Dominion Valnex",
+      "type": "application/xhtml+xml",
+      "url": "https://dominionvalnex-au.com/about-us",
+      "description": "Who Dominion Valnex is, the principles it is built on, and the scale of the platform.",
+      "representativeQueries": [
+        "about Dominion Valnex",
+        "Dominion Valnex company Australia"
+      ]
+    },
+    {
+      "identifier": "urn:air:dominionvalnex-au.com:page:how-it-works",
+      "displayName": "How Dominion Valnex Works",
+      "type": "application/xhtml+xml",
+      "url": "https://dominionvalnex-au.com/how-it-works",
+      "description": "The three steps to open an account and how the market engine and human analyst work together.",
+      "representativeQueries": [
+        "how Dominion Valnex works",
+        "Dominion Valnex steps to start"
+      ]
+    },
+    {
+      "identifier": "urn:air:dominionvalnex-au.com:page:why-invest",
+      "displayName": "Why Invest With Dominion Valnex",
+      "type": "application/xhtml+xml",
+      "url": "https://dominionvalnex-au.com/why-invest",
+      "description": "Custody, security controls and the features included with a Dominion Valnex account.",
+      "representativeQueries": [
+        "why invest Dominion Valnex",
+        "Dominion Valnex security and custody"
+      ]
+    },
+    {
+      "identifier": "urn:air:dominionvalnex-au.com:page:faq",
+      "displayName": "Dominion Valnex FAQ",
+      "type": "application/xhtml+xml",
+      "url": "https://dominionvalnex-au.com/faq",
+      "description": "Answers to common questions about deposits, withdrawals, security, fees and registration.",
+      "representativeQueries": [
+        "Dominion Valnex FAQ",
+        "Dominion Valnex minimum deposit"
+      ]
+    },
+    {
+      "identifier": "urn:air:dominionvalnex-au.com:page:contact",
+      "displayName": "Contact Dominion Valnex",
+      "type": "application/xhtml+xml",
+      "url": "https://dominionvalnex-au.com/contact-us",
+      "description": "Contact details and a message form for the Dominion Valnex support team.",
+      "representativeQueries": [
+        "contact Dominion Valnex",
+        "Dominion Valnex support Australia"
+      ]
+    },
+    {
+      "identifier": "urn:air:dominionvalnex-au.com:page:sign-up",
+      "displayName": "Dominion Valnex Sign Up",
+      "type": "application/xhtml+xml",
+      "url": "https://dominionvalnex-au.com/sign-up",
+      "description": "Free registration form to open a Dominion Valnex account.",
+      "representativeQueries": [
+        "Dominion Valnex sign up",
+        "open a Dominion Valnex account"
+      ]
+    },
+    {
+      "identifier": "urn:air:dominionvalnex-au.com:page:risk-disclosure",
+      "displayName": "Dominion Valnex Risk Disclosure",
+      "type": "application/xhtml+xml",
+      "url": "https://dominionvalnex-au.com/risk-disclosure",
+      "description": "Risk disclosure covering capital at risk, returns, regulatory status and liquidity.",
+      "representativeQueries": [
+        "Dominion Valnex risk disclosure",
+        "Dominion Valnex trading risks"
+      ]
+    },
+    {
+      "identifier": "urn:air:dominionvalnex-au.com:page:privacy-policy",
+      "displayName": "Dominion Valnex Privacy Policy",
+      "type": "application/xhtml+xml",
+      "url": "https://dominionvalnex-au.com/privacy-policy",
+      "description": "How Dominion Valnex collects, uses, shares and retains personal information.",
+      "representativeQueries": [
+        "Dominion Valnex privacy policy",
+        "Dominion Valnex data protection"
+      ]
+    },
+    {
+      "identifier": "urn:air:dominionvalnex-au.com:page:terms-of-use",
+      "displayName": "Dominion Valnex Terms of Use",
+      "type": "application/xhtml+xml",
+      "url": "https://dominionvalnex-au.com/terms-of-use",
+      "description": "Terms governing use of the Dominion Valnex website and services.",
+      "representativeQueries": [
+        "Dominion Valnex terms of use",
+        "Dominion Valnex agreement"
+      ]
+    }
+  ]
+}
