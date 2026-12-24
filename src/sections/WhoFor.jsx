@@ -6,18 +6,19 @@ import { WHO_FOR } from '../data/content.js';
 export default function WhoFor() {
   return (
     <section className="section section--surface">
-      <div className="container" style={{ maxWidth: 760 }}>
+      <div className="container">
         <SectionHead title={WHO_FOR.title} lead={WHO_FOR.lead} />
-        <Reveal>
-          <ul className="who-for">
-            {WHO_FOR.items.map((t) => (
-              <li key={t}>
-                <Icon name="check" size={16} />
-                {t}
-              </li>
-            ))}
-          </ul>
-        </Reveal>
+        <ul className="who-for">
+          {WHO_FOR.items.map((item, i) => (
+            <Reveal as="li" className="who-for__card" delay={i * 70} key={item.title}>
+              <span className="card__icon">
+                <Icon name={item.icon} size={22} />
+              </span>
+              <h3 className="card__title">{item.title}</h3>
+              <p className="card__text">{item.text}</p>
+            </Reveal>
+          ))}
+        </ul>
       </div>
     </section>
   );

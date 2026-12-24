@@ -131,10 +131,26 @@ export const WHO_FOR = {
   title: 'Who Is Dominion Valnex For?',
   lead: '',
   items: [
-    'Beginners who want to try trading without learning complex charts',
-    "Busy professionals who can't watch markets all day",
-    'Experienced traders who want faster data and automation',
-    'Australians looking for a local-focused platform with real support',
+    {
+      icon: 'user',
+      title: 'Beginners',
+      text: 'You want to try trading without learning complex charts.',
+    },
+    {
+      icon: 'clock',
+      title: 'Busy Professionals',
+      text: "You can't watch the markets all day.",
+    },
+    {
+      icon: 'chart',
+      title: 'Experienced Traders',
+      text: 'You want faster data and automation.',
+    },
+    {
+      icon: 'globe',
+      title: 'Australian Investors',
+      text: 'You want a platform focused on Australia with real support.',
+    },
   ],
 };
 

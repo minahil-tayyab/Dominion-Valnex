@@ -8,20 +8,18 @@ export default function TradingModes() {
     <section className="section section--surface">
       <div className="container">
         <SectionHead title={MODES.title} lead={MODES.lead} />
-        <div className="features modes">
+        <div className="modes">
           {MODES.cards.map((c, i) => (
             <Reveal
-              className={`features__tile modes__card modes__card--${i === 0 ? 'auto' : 'signal'}`}
+              className={`modes__card modes__card--${i === 0 ? 'auto' : 'signal'}`}
               delay={i * 80}
               key={c.title}
             >
               <span className="card__icon">
-                <Icon name={c.icon} size={22} />
+                <Icon name={c.icon} size={24} />
               </span>
-              <div>
-                <h3 className="card__title">{c.title}</h3>
-                <p className="card__text">{c.text}</p>
-              </div>
+              <h3 className="card__title">{c.title}</h3>
+              <p className="card__text">{c.text}</p>
             </Reveal>
           ))}
         </div>
