@@ -1,10 +1,14 @@
-import { useEffect, useRef, useState } from 'react';
+import { useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
-import 'intl-tel-input/dist/css/intlTelInput.min.css';
+import PhoneField from './PhoneField.jsx';
+import { formatNational, getPhoneFormat } from '../lib/phoneFormat.js';
+import { parsePhoneInput, validatePhone } from '../lib/phoneRules.js';
+import { usePhoneField } from '../lib/usePhoneField.js';
 import { SITE } from '../data/content.js';
 
-// Lead form with an intl-tel-input phone field. Utils are attached eagerly at
-// init so the example placeholder renders at page load (not on first focus).
+// Lead form with the same phone field as the other Zeetech sites: a flag and
+// dial code prefix, country pre-selected from the browser timezone (no IP
+// lookup), leading-zero rejection, and an E.164 number on submit.
 
 export default function RegistrationForm({
   idPrefix = 'hero',
@@ -14,92 +18,45 @@ export default function RegistrationForm({
   showConsent = true,
 }) {
   const navigate = useNavigate();
-  const phoneRef = useRef(null);
-  const itiRef = useRef(null);
-  const utilsReady = useRef(null);
   const [errors, setErrors] = useState({});
   const [formError, setFormError] = useState('');
   const [success, setSuccess] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [agreed, setAgreed] = useState(true);
+  const [phone, setPhone] = useState('');
+
+  const { country, onCountryChange, markSettled, toE164 } = usePhoneField('AU');
+  const countryRef = useRef(country);
+  countryRef.current = country;
 
   const fid = (name) => `${idPrefix}-${name}`;
 
-  useEffect(() => {
-    const input = phoneRef.current;
-    if (!input || itiRef.current) return;
+  const handlePhoneChange = (event) => {
+    markSettled();
+    // A pasted full international number is reduced to national digits and,
+    // when it carries another country's dial code, the flag moves to match.
+    // That is what stops the code being applied twice on submit. A leading
+    // zero is kept so validatePhone can reject it with a message saying why.
+    const parsed = parsePhoneInput(event.target.value, countryRef.current);
+    if (parsed.iso !== countryRef.current) onCountryChange(parsed.iso);
+    const { mask } = getPhoneFormat(parsed.iso);
+    const next = formatNational(parsed.national, mask);
+    setPhone(next);
+    if (errors.phone) {
+      setErrors((prev) => ({ ...prev, phone: validatePhone(next) }));
+    }
+  };
 
-    let destroyed = false;
+  const handlePhoneBlur = () => {
+    setErrors((prev) => ({ ...prev, phone: validatePhone(phone) }));
+  };
 
-    // Lazy-load the library so its JS stays off the critical path. Until it
-    // arrives the field is a plain tel input with a static placeholder.
-    (async () => {
-      let itiMod;
-      try {
-        itiMod = await import('intl-tel-input');
-      } catch {
-        return; // plain input remains fully usable
-      }
-      if (destroyed) return;
-
-      const iti = itiMod.default(input, {
-        // AU flag + dial code render instantly; a background geo check refines it later.
-        initialCountry: 'au',
-      });
-      itiRef.current = iti;
-
-      // Validators + example placeholder attach on idle or first focus -
-      // whichever comes first - never during initial page load.
-      const attachUtils = () => {
-        if (utilsReady.current) return;
-        utilsReady.current = new Promise((r) => {
-          itiMod.default
-            .attachUtils(() => import('intl-tel-input/utils'))
-            .then(r)
-            .catch(() => r());
-        });
-      };
-      input.addEventListener('focus', attachUtils, { once: true });
-      const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 2000));
-      idle(attachUtils);
-
-      // Quietly refine the country from the visitor's IP - but never clobber
-      // anything the user has already typed (ipapi.co is Cloudflare-blocked
-      // on localhost, so ipwho.is leads the chain).
-      (async () => {
-        let code = '';
-        try {
-          const res = await fetch('https://ipwho.is/');
-          const data = await res.json();
-          code = data.country_code;
-        } catch {
-          try {
-            const res = await fetch('https://ipapi.co/json/');
-            const data = await res.json();
-            code = data.country_code;
-          } catch {
-            code = '';
-          }
-        }
-        // Only update if this iti instance is still the live one (StrictMode
-        // double-mount destroys the first instance before its fetch resolves).
-        if (code && input.value.trim() === '' && itiRef.current === iti) {
-          try {
-            iti.setCountry(code);
-          } catch {
-            /* instance was torn down mid-flight */
-          }
-        }
-      })();
-    })();
-
-    return () => {
-      destroyed = true;
-      itiRef.current?.destroy();
-      itiRef.current = null;
-      utilsReady.current = null;
-    };
-  }, []);
+  const handleCountryChange = (iso) => {
+    onCountryChange(iso);
+    if (errors.phone) {
+      setErrors((prev) => ({ ...prev, phone: validatePhone(phone) }));
+    }
+  };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -118,33 +75,9 @@ export default function RegistrationForm({
     // Honeypot - bots fill it, humans never see it.
     if (data.website) return;
 
-    // Phone: full validation once utils are loaded; raw sanity check otherwise.
-    let phone = data.phone.trim();
-    const iti = itiRef.current;
-    if (iti) {
-      let valid = false;
-      try {
-        valid = iti.isValidNumber();
-      } catch {
-        // utils may still be attaching - wait briefly, then retry.
-        await Promise.race([
-          utilsReady.current || Promise.resolve(),
-          new Promise((r) => setTimeout(r, 3000)),
-        ]);
-        try {
-          valid = iti.isValidNumber();
-        } catch {
-          valid = false;
-        }
-      }
-      if (valid) {
-        phone = iti.getNumber();
-      } else if (phone.replace(/\D/g, '').length < 7) {
-        errs.phone = 'Enter a valid phone number';
-      }
-    } else if (phone.replace(/\D/g, '').length < 7) {
-      errs.phone = 'Enter a valid phone number';
-    }
+    // Phone: national number only; the dial code is in the prefix beside it.
+    const phoneError = validatePhone(phone);
+    if (phoneError) errs.phone = phoneError;
 
     if (showConsent && !agreed) {
       errs.consent = 'Please accept to continue';
@@ -165,7 +98,7 @@ export default function RegistrationForm({
           email: data.email.trim(),
           firstName: data.firstName.trim(),
           lastName: data.lastName.trim(),
-          phone,
+          phone: toE164(phone),
           offerName: SITE.offerName,
           custom1: SITE.url,
           custom2: window.location.href,
@@ -251,17 +184,23 @@ export default function RegistrationForm({
 
       <div className="field">
         <label htmlFor={fid('phone')}>Phone number</label>
-        {/* no placeholder: intl-tel-input generates a real example number
-            for whichever country is selected (e.g. 412 345 678 / 301 2345678) */}
-        <input
+        <PhoneField
           id={fid('phone')}
-          ref={phoneRef}
           name="phone"
-          type="tel"
-          autoComplete="tel"
-          className={errors.phone ? 'input-error' : ''}
+          iso={country}
+          onIsoChange={handleCountryChange}
+          value={phone}
+          onChange={handlePhoneChange}
+          onBlur={handlePhoneBlur}
+          invalid={Boolean(errors.phone)}
+          describedBy={errors.phone ? fid('phone-error') : undefined}
+          placeholder={getPhoneFormat(country).example}
         />
-        {errors.phone && <span className="error-text">{errors.phone}</span>}
+        {errors.phone && (
+          <span className="error-text" id={fid('phone-error')}>
+            {errors.phone}
+          </span>
+        )}
       </div>
 
       {showConsent && (
