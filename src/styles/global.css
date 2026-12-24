@@ -3488,3 +3488,19 @@ button {
     padding: 20px;
   }
 }
+
+/* ---------- 320px screens ---------- */
+
+@media (max-width: 360px) {
+  /* Hero submit button ("Create My Free Account") drops to 14px so the label
+     fits comfortably on a 320px viewport. */
+  .hero-form-card .form .btn {
+    font-size: 14px;
+  }
+
+  /* Feature tiles stack vertically: icon first, then heading, then text. */
+  .features .features__tile {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
