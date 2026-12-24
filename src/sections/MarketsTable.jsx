@@ -5,7 +5,7 @@ import { MARKETS } from '../data/content.js';
 
 export default function MarketsTable() {
   return (
-    <section className="section section--deep">
+    <section className="section section--deep cv-auto">
       <div className="container" style={{ maxWidth: 860 }}>
         <SectionHead title={MARKETS.title} lead={MARKETS.lead} />
         <Reveal className="markets">

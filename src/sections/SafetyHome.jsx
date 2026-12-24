@@ -5,7 +5,7 @@ import { SAFETY_HOME } from '../data/content.js';
 
 export default function SafetyHome() {
   return (
-    <section className="section section--deep">
+    <section className="section section--deep cv-auto">
       <div className="container">
         <SectionHead title={SAFETY_HOME.title} lead={SAFETY_HOME.lead} />
         <div className="safety">

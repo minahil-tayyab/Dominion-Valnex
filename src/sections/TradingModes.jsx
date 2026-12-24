@@ -5,7 +5,7 @@ import { MODES } from '../data/content.js';
 
 export default function TradingModes() {
   return (
-    <section className="section section--surface">
+    <section className="section section--surface cv-auto">
       <div className="container">
         <SectionHead title={MODES.title} lead={MODES.lead} />
         <div className="modes">

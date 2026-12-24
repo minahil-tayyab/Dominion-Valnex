@@ -1,5 +1,4 @@
 import useMeta from '../hooks/useMeta.js';
-import BelowTheFold from '../components/BelowTheFold.jsx';
 import Hero from '../sections/Hero.jsx';
 import TrustBar from '../sections/TrustBar.jsx';
 import WhatIs from '../sections/WhatIs.jsx';
@@ -26,28 +25,23 @@ export default function Home() {
     ],
   });
 
+  // Everything renders in one pass. The below-the-fold sections carry the
+  // cv-auto class (content-visibility: auto), so the browser skips their
+  // layout and paint until they approach the viewport - no staggered timers
+  // needed, and no cascade of layout work during load.
   return (
     <>
       <Hero />
       <TrustBar />
-      {/* Below the fold: batches mount on idle, staggered so no single long task */}
-      <BelowTheFold>
-        <WhatIs />
-        <ThreeSteps />
-      </BelowTheFold>
-      <BelowTheFold delay={120}>
-        <WhyChoose />
-        <MarketsTable />
-      </BelowTheFold>
-      <BelowTheFold delay={240}>
-        <TradingModes />
-        <SafetyHome />
-      </BelowTheFold>
-      <BelowTheFold delay={360}>
-        <WhoFor />
-        <FinalCta />
-        <FaqSection />
-      </BelowTheFold>
+      <WhatIs />
+      <ThreeSteps />
+      <WhyChoose />
+      <MarketsTable />
+      <TradingModes />
+      <SafetyHome />
+      <WhoFor />
+      <FinalCta />
+      <FaqSection />
     </>
   );
 }

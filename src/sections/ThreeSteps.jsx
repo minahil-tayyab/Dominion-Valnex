@@ -6,7 +6,7 @@ import { HOME_STEPS } from '../data/content.js';
 // Three numbered step cards, same content width as the Features section.
 export default function ThreeSteps() {
   return (
-    <section className="section section--deep">
+    <section className="section section--deep cv-auto">
       <div className="container">
         <SectionHead title={HOME_STEPS.title} lead={HOME_STEPS.lead} />
         <div className="steps">

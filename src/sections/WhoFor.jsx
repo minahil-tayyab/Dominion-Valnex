@@ -5,7 +5,7 @@ import { WHO_FOR } from '../data/content.js';
 
 export default function WhoFor() {
   return (
-    <section className="section section--surface">
+    <section className="section section--surface cv-auto">
       <div className="container">
         <SectionHead title={WHO_FOR.title} lead={WHO_FOR.lead} />
         <ul className="who-for">

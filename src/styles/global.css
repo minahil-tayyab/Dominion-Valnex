@@ -103,6 +103,13 @@ button {
   padding: 0;
 }
 
+/* Below-the-fold sections skip layout and paint until they approach the
+   viewport. Keeps first render cheap without changing the final page. */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
+}
+
 /* (dot-matrix texture removed for paint performance) */
 
 .section-head {

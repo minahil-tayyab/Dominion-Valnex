@@ -43,16 +43,34 @@
         rel="stylesheet"
       />
     </noscript>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-H8TSXGCGQC"></script>
+    <!-- Google tag (gtag.js) - loaded only after the page is interactive so the
+         analytics script never competes with first render or first input. Any
+         interaction starts it immediately; otherwise it loads shortly after the
+         load event. -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag() {
         dataLayer.push(arguments);
       }
       gtag('js', new Date());
-
       gtag('config', 'G-H8TSXGCGQC');
+      (function () {
+        var loaded = false;
+        function loadGtag() {
+          if (loaded) return;
+          loaded = true;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-H8TSXGCGQC';
+          document.head.appendChild(s);
+        }
+        ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (ev) {
+          window.addEventListener(ev, loadGtag, { once: true, passive: true });
+        });
+        window.addEventListener('load', function () {
+          setTimeout(loadGtag, 3500);
+        });
+      })();
     </script>
     <script type="application/ld+json">
       {

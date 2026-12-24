@@ -6,7 +6,7 @@ import { WHY_AUSTRALIANS } from '../data/content.js';
 // Icon-first tiles, same grid as the Features section.
 export default function WhyChoose() {
   return (
-    <section className="section section--surface">
+    <section className="section section--surface cv-auto">
       <div className="container">
         <SectionHead title={WHY_AUSTRALIANS.title} lead={WHY_AUSTRALIANS.lead} />
         <div className="features">

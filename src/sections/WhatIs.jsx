@@ -4,7 +4,7 @@ import { WHAT_IS } from '../data/content.js';
 
 export default function WhatIs() {
   return (
-    <section className="section section--surface">
+    <section className="section section--surface cv-auto">
       <div className="container" style={{ maxWidth: 820 }}>
         <SectionHead title={WHAT_IS.title} />
         <Reveal className="what-is">
